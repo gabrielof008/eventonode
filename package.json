@@ -1,0 +1,12 @@
+{
+  "name": "evento-copa",
+  "version": "1.0.0",
+  "description": "Evento Copa do Mundo 2026",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
